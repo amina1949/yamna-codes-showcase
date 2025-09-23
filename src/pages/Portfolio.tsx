@@ -2,7 +2,7 @@ import { useState, useEffect } from 'react';
 import { Mail, Phone, MapPin, Github, Linkedin, Download, Menu, X, Star, Code, Database, Sparkles, Trophy, User, GraduationCap, Briefcase, FolderOpen } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent } from '@/components/ui/card';
-import yamnaProfile from '@/assets/yamna-profile.jpg';
+import yamnaProfile from '@/assets/yamna-profile.png';
 
 const Portfolio = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
