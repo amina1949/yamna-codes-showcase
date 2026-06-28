@@ -22,10 +22,10 @@ const Portfolio = () => {
   };
 
   const skills = {
-    frontend: ['HTML', 'CSS', 'JavaScript', 'React'],
+    frontend: ['HTML', 'CSS', 'JavaScript', 'React','TypeScript','bootstrap'],
     backend: ['Laravel', 'Node.js', 'Express'],
     database: ['MySQL', 'PostgreSQL', 'MongoDB'],
-    tools: ['Git']
+    tools: ['Git & GitHub' ,'Version Control' ,'Docker' ,'Postman' ,'VS Code']
   };
 
   const projects = [
@@ -99,6 +99,24 @@ const Portfolio = () => {
                   )}
                 </button>
               ))}
+               <a 
+                href="https://github.com/amina1949" 
+                target="_blank" 
+                rel="noopener noreferrer" 
+                className="flex items-center gap-2 text-muted-foreground hover:text-primary transition-colors"
+              >
+                <Github size={20} />
+                GitHub
+              </a>
+              <a 
+                href="https://www.linkedin.com/in/maskadal-yamna-9420a9352" 
+                target="_blank" 
+                rel="noopener noreferrer" 
+                className="flex items-center gap-2 text-muted-foreground hover:text-primary transition-colors"
+              >
+                <Linkedin size={20} />
+                LinkedIn
+              </a>
             </div>
 
             {/* Mobile Menu Button */}
@@ -498,6 +516,19 @@ const Portfolio = () => {
                     </div>
                   </CardContent>
                 </Card>
+                <Card className="bg-gradient-to-br from-card/50 to-card/30 backdrop-blur-sm border border-border hover:border-primary/50 transition-all duration-300 hover:scale-105 group">
+                  <CardContent className="p-4">
+                    <div className="flex items-center gap-4">
+                      <div className="w-12 h-12 bg-gradient-to-r from-blue-600 to-blue-500 rounded-full flex items-center justify-center group-hover:scale-110 transition-transform duration-300">
+                        <Linkedin size={20} className="text-white" />
+                      </div>
+                      <div>
+                        <p className="font-medium text-foreground">LinkedIn</p>
+                        <p className="text-muted-foreground text-sm">maskadal-yamna-9420a9352</p>
+                      </div>
+                    </div>
+                  </CardContent>
+                </Card>
               </div>
             </div>
 
@@ -557,10 +588,17 @@ const Portfolio = () => {
               <a href="tel:0695102123" className="w-12 h-12 bg-gradient-to-r from-green-500 to-teal-500 rounded-full flex items-center justify-center hover:scale-110 transition-transform duration-300 group">
                 <Phone size={20} className="text-white group-hover:animate-bounce" />
               </a>
+              
+              <a href="https://www.linkedin.com/in/maskadal-yamna-9420a9352" target="_blank" rel="noopener noreferrer" className="w-12 h-12 bg-gradient-to-r from-blue-600 to-blue-500 rounded-full flex items-center justify-center hover:scale-110 transition-transform duration-300 group">
+                <Linkedin size={20} className="text-white group-hover:animate-bounce" />
+              </a>
+              <a href="https://github.com/amina1949" target="_blank" rel="noopener noreferrer" className="w-12 h-12 bg-gradient-to-r from-purple-500 to-pink-500 rounded-full flex items-center justify-center hover:scale-110 transition-transform duration-300 group">
+                <Github size={20} className="text-white group-hover:animate-bounce" />
+              </a>
             </div>
             
             <p className="text-sm text-muted-foreground">
-              © 2024 Yamna Maskadal. Tous droits réservés.
+               Yamna Maskadal. Tous droits réservés.
             </p>
           </div>
         </div>
